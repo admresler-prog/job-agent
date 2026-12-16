@@ -916,15 +916,15 @@
         "nazev": "Process Mining Data Analyst/Data Engineer (m/f)",
         "odkaz": "https://www.jobs.cz/rpd/2001526630/",
         "kategorie": "Datový analytik",
-        "skore": 80,
+        "skore": 65,
         "duvody": [
-            "+15: Text výslovně připouští začátečníky",
+            "Juniorská úroveň není potvrzena – ověř požadavky.",
             "+10: Zmíněna práce z domova; rozsah ověř v nabídce",
             "+10: Zmíněny analytické nástroje"
         ],
         "vyhodnoceno": true,
         "verze_hodnoceni": 4,
-        "zkontrolovano": "2026-12-09T20:54:24.098111+00:00",
+        "zkontrolovano": "2026-12-16T17:12:30.321816+00:00",
         "novy": false
     },
     "2001528651": {
@@ -1315,6 +1315,6 @@
         "vyhodnoceno": true,
         "verze_hodnoceni": 4,
         "zkontrolovano": "2026-12-16T02:18:39.332434+00:00",
-        "novy": true
+        "novy": false
     }
 }
