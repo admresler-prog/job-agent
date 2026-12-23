@@ -1036,7 +1036,7 @@
         ],
         "vyhodnoceno": true,
         "verze_hodnoceni": 4,
-        "zkontrolovano": "2026-12-21T15:13:29.444562+00:00",
+        "zkontrolovano": "2026-12-23T13:45:31.868624+00:00",
         "novy": false
     },
     "2001551917": {
@@ -1345,7 +1345,7 @@
         "vyhodnoceno": true,
         "verze_hodnoceni": 4,
         "zkontrolovano": "2026-12-22T13:58:24.986505+00:00",
-        "novy": true
+        "novy": false
     },
     "2001601864": {
         "nazev": "DATOVÝ ANALYTIK JUNIOR / SUPPORT",
@@ -1361,6 +1361,21 @@
         "vyhodnoceno": true,
         "verze_hodnoceni": 4,
         "zkontrolovano": "2026-12-22T13:58:49.902314+00:00",
+        "novy": false
+    },
+    "2001605369": {
+        "nazev": "Tester/testerka",
+        "odkaz": "https://www.jobs.cz/rpd/2001605369/",
+        "kategorie": "QA tester",
+        "skore": 60,
+        "duvody": [
+            "Juniorská úroveň není potvrzena – ověř požadavky.",
+            "+10: Zmíněna práce z domova; rozsah ověř v nabídce",
+            "+5: Konkrétní QA činnosti nebo nástroje"
+        ],
+        "vyhodnoceno": true,
+        "verze_hodnoceni": 4,
+        "zkontrolovano": "2026-12-23T13:45:22.294171+00:00",
         "novy": true
     }
 }
